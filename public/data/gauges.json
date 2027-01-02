@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T09:48:15.957Z",
+  "generated_at": "2027-01-02T09:11:38.858Z",
   "sources": [
    "Open-Meteo archive + forecast (CC BY 4.0) — расчёт льда",
    "allrivers.info — последние опубликованные измерения гидропостов"
@@ -15,8 +15,8 @@
    "state": "solid",
    "ice_on": "2026-12-01",
    "thickness_cm": 34,
-   "fdd": 394,
-   "days_since_ice_on": 31,
+   "fdd": 411,
+   "days_since_ice_on": 32,
    "est_ice_off": null,
    "note": "Ориентировочно ~34 см по сумме морозов с 2026-12-01. Это расчёт, не измерение: у берега, на течении и у родников лёд тоньше.",
    "provenance": "generated"
@@ -27,8 +27,8 @@
    "state": "solid",
    "ice_on": "2026-11-21",
    "thickness_cm": 43,
-   "fdd": 411,
-   "days_since_ice_on": 41,
+   "fdd": 427,
+   "days_since_ice_on": 42,
    "est_ice_off": null,
    "note": "Ориентировочно ~43 см по сумме морозов с 2026-11-21. Это расчёт, не измерение: у берега, на течении и у родников лёд тоньше.",
    "provenance": "generated"
